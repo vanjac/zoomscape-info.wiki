@@ -13,7 +13,7 @@ The following archive extensions have been found in ZoomScape games (not includi
 | `.RLD`             | [`.RLD`](Music)
 | `.SNL`             | [`.VOC`](https://moddingwiki.shikadi.net/wiki/VOC_Format)
 | `.TXL`             | `.TXT`
-| `.ZSL`             | `.ZI`, `.ZA0`
+| `.ZSL`             | [`.ZI`](Scape Description File), `.ZA0`
 
 File format description:
 
