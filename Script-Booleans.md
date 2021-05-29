@@ -2,8 +2,8 @@ Boolean properties are expressions with the form `[property] of [thing]`. (TODO 
 
 Possible things are:
 - `user`
-- Room names
-- Walls?? (`[room] [wall num]`)
+- [[Room]] names
+- [Objects](object) in room (`[room] [num]`)
 
 Possible properties are:
 - `flag [num]`
