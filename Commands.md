@@ -5,14 +5,14 @@ Commands available in [[Command Files]]:
 | `select` || Used with `onKey ENTER select`
 | `else`
 | `endif`
-| `ifFailed`
+| `ifFailed` || Certain commands set a "failed" flag. This checks the most recent command.
 | `ifOff` || Check value of a [boolean property](Boolean-Properties)
 | `ifOn`
 | `ifTimer` || Check the value of the timer using a comparison operator like `<` or `>`
 | `beep`
 | `cancelMusic` | Added 1.50 | Never used. What's the difference between this and `stopMusic`?
 | `cancelSound` | Added 1.50 | Never used
-| `dialog` || Open a yes/no confirmation dialog. Use `ifFailed` to check result.
+| `dialog` || Open a yes/no confirmation dialog.  Fail if user chooses "no".
 | `dumpLocation` || Never used
 | `elevate`
 | `exec` || Execute another script (filename with extension)
@@ -65,12 +65,12 @@ Commands available in [[Command Files]]:
 | `setTimerZeroCommand` || Seems to be identical to `onTimerZero`??
 | `setViewScreen`
 | `setViewWidthHeight` || Set size of 3D view (see also `positionView`)
-| `setZoomMode` || `ON`/`OFF`. Only ever used with `ON`
+| `setZoomMode` || `ON`/`OFF`. On means the mouse controls movement, off means the cursor is visible.
 | `showText` || Specify a `.txt` file
 | `startTimer`
 | `stopMusic`
-| `stopSound`
-| `stopTimer`
+| `stopSound` || Fail if nothing playing
+| `stopTimer` || Fail if nothing playing
 | `teleport` || I'm guessing the arguments are `X,Y,Z rotation room`. rotation seems to span 0 - 65535.
 | `turn` || Set a [boolean property](Boolean-Properties) to be `on` or `off`
-| `zoomMode` || `ON`/`OFF`. Only ever used with `ON`. What's the difference between this and `setZoomMode`?
+| `zoomMode` || `ON`/`OFF`. Fail if zoom mode already matches value. What's the difference between this and `setZoomMode`?
