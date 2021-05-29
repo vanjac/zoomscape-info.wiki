@@ -10,12 +10,12 @@ The following archive extensions have been found in ZoomScape games (not includi
 |--------------------|---------------------------|
 | `.ADL`             | [`.ADL`, `.XMI`](Music)
 | `.ARC`             | Generic
-| `.BUL`             | [`.BUM`](Command Files)
-| `.CFL`             | [`.CMD`](Command Files)
-| `.CLL`             | [`.CLK`](Command Files)
+| `.BUL`             | [`.BUM`](Command-Files)
+| `.CFL`             | [`.CMD`](Command-Files)
+| `.CLL`             | [`.CLK`](Command-Files)
 | `.CMS`             | [`.CMS`](Images)
 | `.CXL`             | [`.CMX`](Images)
-| `.EVL`, `.E`       | [`.BUM`, `.CLK`, `.CMD`](Command Files)
+| `.EVL`, `.E`       | [`.BUM`, `.CLK`, `.CMD`](Command-Files)
 | `.IML`, `.I`       | [`.CMP`, `.CUR`, `.IMG`, `.IM2`, `.IM5`](Images)
 | `.IMS`             | [`.IMS`](Images)
 | `.RLD`             | [`.RLD`, `.XMI`](Music)
@@ -23,7 +23,7 @@ The following archive extensions have been found in ZoomScape games (not includi
 | `.TXL`, `.T`       | `.TXT`
 | `.XML`             | [`.XMI`](Music)
 | `.ZAL`             | `.ZA0`
-| `.ZSL`, `.Z`       | [`.ZI`](Scape-Description-File), `.ZA0`, [`.CMD`](Command Files)
+| `.ZSL`, `.Z`       | [`.ZI`](Scape-Description-File), `.ZA0`, [`.CMD`](Command-Files)
 
 ## File format description
 
