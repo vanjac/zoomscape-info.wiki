@@ -26,6 +26,8 @@ Additional metadata:
 
 "Movie" files are animated images with multiple frames (audio data is stored separately). Typically uses the extension `.MOL`.
 
+A special type of movie is a "mouse-driven movie", which is controlled by moving the mouse.
+
 Additional metadata:
 - \# of frames
 - Has 'spot sound' markers?
