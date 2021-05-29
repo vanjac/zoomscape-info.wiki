@@ -43,7 +43,7 @@ Commands available in [[Event Scripts]]:
 | `setCursor` || Accepts 1 or 2 integers
 | `setCursorMode` || Either `OFF`, `ON`, or `POPUP`
 | `setGround` || Ground color (RGB triple)
-| `setImage` || Set texture of specific [[Object]] of [[Room]]
+| `setImage` || Set texture of specific [Object](Objects) of [Room](Rooms)
 | `setMouseMoveSpeed`
 | `setMouseRotateSpeed`
 | `setMusicDriver` | Removed 1.45
