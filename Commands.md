@@ -1,4 +1,4 @@
-Commands available in [[Event Scripts]]:
+Commands available in [[Command Files]]:
 
 | Command | History | Notes |
 |---------|---------|-------|
