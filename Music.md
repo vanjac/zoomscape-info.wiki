@@ -1,0 +1,1 @@
+ZoomScape plays MIDI music in the [XMI](http://www.vgmpf.com/Wiki/index.php?title=XMI) format. Games often provide multiple versions of the music for different sound cards. `.ADL` files are AdLib versions and `.RLD` files are Roland versions. The [[config file]] selects which music archive is used.
