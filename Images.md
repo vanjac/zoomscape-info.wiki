@@ -3,7 +3,7 @@ ZoomScape uses a common image format with various extensions (`.CMP`, `.CMS`, `.
 The files have the header `LzH2`. (is this related to [LHA](https://en.wikipedia.org/wiki/LHA_(file_format)) compression?)
 
 Using ScapePic the following metadata can be read from image files:
-- Type (eg. "Image", "Mouse-driven movie", "Cursor")
+- Type (eg. "Image", "Movie", "Mouse-driven movie", "Cursor")
 - Size (pixels)
 - Scale (pixels/meter)
 - Full colors
@@ -19,16 +19,27 @@ Using ScapePic the following metadata can be read from image files:
 
 "Cursor" files are mouse cursor bitmaps. Typically uses the extension `.CUR`.
 
-Additional metadata:
+Cursor metadata:
 - Hot spot
 
 ## Movie
 
-"Movie" files are animated images with multiple frames (audio data is stored separately). Typically uses the extension `.MOL`.
+"Movie" files are animated images with multiple frames (audio data is stored separately). Typically uses the extension `.MOL` or `.IMG`.
 
-A special type of movie is a "mouse-driven movie", which is controlled by moving the mouse.
+Movie metadata:
+- \# of frames
+- Milliseconds per frame
+- Sound delay
+- Uses frame to frame page flipping?
+- Has 'spot sound' markers?
+- Has palette changes (and requires page-flipping)?
+- Has interleaved sound?
 
-Additional metadata:
+### Mouse-driven movie
+
+Special type of movie that uses the mouse to scrub frames.
+
+Mouse-driven movie metadata:
 - \# of frames
 - Has 'spot sound' markers?
 - First image
