@@ -19,6 +19,7 @@ The following archive extensions have been found in ZoomScape games (not includi
 | `.SNL`, `.VOL`     | [`.VOC`](https://moddingwiki.shikadi.net/wiki/VOC_Format)
 | `.TXL`             | `.TXT`
 | `.XML`             | `.XMI`
+| `.ZAL`             | `.ZA0`
 | `.ZSL`             | [`.ZI`](Scape-Description-File), `.ZA0`
 
 File format description:
