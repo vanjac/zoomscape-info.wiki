@@ -1,4 +1,4 @@
-ZoomScape reads images with the extensions `.CMP`, `.IM2`, and `.IM5`. They are compressed with an unknown format, but they can be decompressed using the [T.EXE](https://github.com/vanjac/zoomscape-info/blob/main/T.EXE) "ScapePic" utility included with some games. ([source](https://zenhax.com/viewtopic.php?t=13683)).
+ZoomScape reads images with the extensions `.CMP`, `.CMS`, `.CMX`, `.IM2`, and `.IM5`. They are compressed with an unknown format, but they can be decompressed using the [T.EXE](https://github.com/vanjac/zoomscape-info/blob/main/T.EXE) "ScapePic" utility included with some games. ([source](https://zenhax.com/viewtopic.php?t=13683)).
 
 The files have the header `LzH2`. (is this related to [LHA](https://en.wikipedia.org/wiki/LHA_(file_format)) compression?)
 
