@@ -2,6 +2,8 @@ Data for ZoomScape games is stored in KA Archive files. These have various exten
 
 KA Archives are simple directories of files and ZoomScape treats them as such (even allowing paths to nested files). Their extensions label the type of data inside, but this isn't enforced. 
 
+## Extensions
+
 The following archive extensions have been found in ZoomScape games (not including archives used by the related KA Interactive Book engine):
 
 | Archive extensions | Contained file extensions |
@@ -14,7 +16,7 @@ The following archive extensions have been found in ZoomScape games (not includi
 | `.CMS`             | [`.CMS`](Images)
 | `.CXL`             | [`.CMX`](Images)
 | `.EVL`, `.E`       | [`.BUM`, `.CLK`, `.CMD`](Scripts)
-| `.IML`, `.I`       | [`.CMP`, `.IMG`, `.IM2`, `.IM5`](Images)
+| `.IML`, `.I`       | [`.CMP`, `.CUR`, `.IMG`, `.IM2`, `.IM5`](Images)
 | `.IMS`             | [`.IMS`](Images)
 | `.RLD`             | [`.RLD`, `.XMI`](Music)
 | `.SNL`, `.VOL`, `.S` | [`.SND`, `.VOC`](https://moddingwiki.shikadi.net/wiki/VOC_Format)
@@ -23,7 +25,7 @@ The following archive extensions have been found in ZoomScape games (not includi
 | `.ZAL`             | `.ZA0`
 | `.ZSL`, `.Z`       | [`.ZI`](Scape-Description-File), `.ZA0`, [`.CMD`](Scripts)
 
-File format description:
+## File format description
 
 - Files start with the signature string `KA Archive` followed by 10 null bytes
 - `0x14` WORD: number of files
