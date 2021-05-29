@@ -13,6 +13,8 @@ Argument types:
 
 ## Types of command files
 
-- `.CMD` files are generic command files, usually called by other files using commands like `exec` and `play`. The only(?) special CMD file is `STARTUP.CMD`, which is called at the start of the game.
+- `.CMD` files are generic command files, usually called by other files using commands like `exec` and `play`.
+    - `STARTUP.CMD`: called at the start of the game
+    - `CONFIG.CMD`: seems to be an unused alternative to [KA.CNF](Config-File), called before anything is loaded
 - `.CLK` files are triggered when the player clicks the [object](Objects) named/aliased after the file.
 - `.BUM` files are triggered when the player bumps into the [object](Objects) named/aliased after the file.
