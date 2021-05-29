@@ -1,4 +1,4 @@
-Commands available in [[Scripts]]:
+Commands available in [[Event Scripts]]:
 
 | Command | History | Notes |
 |---------|---------|-------|
@@ -6,7 +6,7 @@ Commands available in [[Scripts]]:
 | `else`
 | `endif`
 | `ifFailed`
-| `ifOff` || Check value of a [boolean property](Script-Booleans)
+| `ifOff` || Check value of a [boolean property](Boolean-Properties)
 | `ifOn`
 | `ifTimer` || Check the value of the timer using a comparison operator like `<` or `>`
 | `beep`
@@ -72,5 +72,5 @@ Commands available in [[Scripts]]:
 | `stopSound`
 | `stopTimer`
 | `teleport` || I'm guessing the arguments are `X,Y,Z rotation room`. rotation seems to span 0 - 65535.
-| `turn` || Set a [boolean property](Script-Booleans) to be `on` or `off`
+| `turn` || Set a [boolean property](Boolean-Properties) to be `on` or `off`
 | `zoomMode` || `ON`/`OFF`. Only ever used with `ON`. What's the difference between this and `setZoomMode`?
