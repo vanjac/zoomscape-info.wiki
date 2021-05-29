@@ -6,22 +6,22 @@ The following archive extensions have been found in ZoomScape games (not includi
 
 | Archive extensions | Contained file extensions |
 |--------------------|---------------------------|
-| `.ADL`             | [`ADL`](Music)
+| `.ADL`             | [`.ADL`, `.XMI`](Music)
 | `.ARC`             | Generic
 | `.BUL`             | [`.BUM`](Scripts)
 | `.CFL`             | [`.CMD`](Scripts)
 | `.CLL`             | [`.CLK`](Scripts)
 | `.CMS`             | [`.CMS`](Images)
 | `.CXL`             | [`.CMX`](Images)
-| `.EVL`             | [`.BUM`, `.CLK`, `.CMD`](Scripts)
-| `.IML`             | [`.CMP`, `.IM2`, `.IM5`](Images)
+| `.EVL`, `.E`       | [`.BUM`, `.CLK`, `.CMD`](Scripts)
+| `.IML`, `.I`       | [`.CMP`, `.IMG`, `.IM2`, `.IM5`](Images)
 | `.IMS`             | [`.IMS`](Images)
-| `.RLD`             | [`.RLD`](Music)
-| `.SNL`, `.VOL`     | [`.SND`, `.VOC`](https://moddingwiki.shikadi.net/wiki/VOC_Format)
-| `.TXL`             | `.TXT`
-| `.XML`             | `.XMI`
+| `.RLD`             | [`.RLD`, `.XMI`](Music)
+| `.SNL`, `.VOL`, `.S` | [`.SND`, `.VOC`](https://moddingwiki.shikadi.net/wiki/VOC_Format)
+| `.TXL`, `.T`       | `.TXT`
+| `.XML`             | [`.XMI`](Music)
 | `.ZAL`             | `.ZA0`
-| `.ZSL`             | [`.ZI`](Scape-Description-File), `.ZA0`
+| `.ZSL`, `.Z`       | [`.ZI`](Scape-Description-File), `.ZA0`, [`.CMD`](Scripts)
 
 File format description:
 
