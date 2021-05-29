@@ -15,8 +15,9 @@ The following archive extensions have been found in ZoomScape games (not includi
 | `.CXL`             | [`.CMX`](Images)
 | `.EVL`             | [`.BUM`, `.CLK`, `.CMD`](Scripts)
 | `.IML`             | [`.CMP`, `.IM2`, `.IM5`](Images)
+| `.IMS`             | [`.IMS`](Images)
 | `.RLD`             | [`.RLD`](Music)
-| `.SNL`, `.VOL`     | [`.VOC`](https://moddingwiki.shikadi.net/wiki/VOC_Format)
+| `.SNL`, `.VOL`     | [`.SND`, `.VOC`](https://moddingwiki.shikadi.net/wiki/VOC_Format)
 | `.TXL`             | `.TXT`
 | `.XML`             | `.XMI`
 | `.ZAL`             | `.ZA0`
