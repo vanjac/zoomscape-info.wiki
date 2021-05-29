@@ -47,7 +47,7 @@ Commands available in [[Scripts]]:
 | `setMouseMoveSpeed`
 | `setMouseRotateSpeed`
 | `setMusicDriver` | Removed 1.45
-| `setObjectResidentLimit`
+| `setObjectResidentLimit` || Possibly related to memory management
 | `setRadius`
 | `setSky` || Sky color (RGB triple, or palette filename in 1.50+)
 | `setSoundDriver` | Removed 1.45
