@@ -1,1 +1,1 @@
-ZoomScript (`.ZSC`) describe the layout of rooms and objects. They compile to `.ZAO` and `.ZI` files. Normally they are not included with games, except Science Adventure II.
+ZoomScript (`.ZSC`) describe the layout of rooms and objects. They compile to `.ZA0` and `.ZI` files. Normally they are not included with games, except Science Adventure II.
