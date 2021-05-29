@@ -33,3 +33,5 @@ The following archive extensions have been found in ZoomScape games (not includi
     - `+0x00` 13 bytes: name string in 8.3 format with a null terminator (usually with garbage following)
     - `+0x0D` DWORD: offset
     - `+0x11` DWORD: size
+
+[This forum post](https://zenhax.com/viewtopic.php?t=9201) possibly indicates another version of the format?
